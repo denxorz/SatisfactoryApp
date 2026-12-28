@@ -46,11 +46,11 @@ using Microsoft.AspNetCore.Components
                    Hidden="@false"
                    InputClass="file-upload-input"
                    tabindex="-1"
-                   @ondrop="@ClearDragClass"
-                   @ondragenter="@SetDragClass"
-                   @ondragleave="@ClearDragClass"
-                   @ondragend="@ClearDragClass">
-        <ActivatorContent>
+                   OnDrop="@ClearDragClass"
+                   OnDragEnter="@SetDragClass"
+                   OnDragLeave="@ClearDragClass"
+                   OnDragEnd="@ClearDragClass">
+        <CustomContent>
             <MudPaper Outlined="true" Class="@_dragClass" Width="200px">
                 <MudStack Row="true" AlignItems="AlignItems.Center" Spacing="2">
                     @if (_isCalculating)
@@ -70,7 +70,8 @@ using Microsoft.AspNetCore.Components
                     }
                 </MudStack>
             </MudPaper>
-        </ActivatorContent>
+        </CustomContent>
+        <SelectedTemplate></SelectedTemplate>
     </MudFileUpload>
     @if (!string.IsNullOrEmpty(_error))
     {

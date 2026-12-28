@@ -20,7 +20,7 @@
                             var summary = GetGroupSummaryStats(group.Key);
                             var meanPos = GetGroupMeanPosition(group.Key);
                             var transportCounts = GetGroupStationCounts(group.Key);
-                            var stabilityData = new double[] { summary.StableCount, summary.UnstableCount };
+                            var stabilitySeries = new double[] { summary.StableCount, summary.UnstableCount }.AsChartDataSet();
                         }
                         <div class="io-card-summary-icons">
                             @if (meanPos.HasValue)
@@ -106,8 +106,8 @@
                                                           ChartType="ChartType.Pie"
                                                           Width="64px"
                                                           Height="64px"
-                                                          InputData="@stabilityData"
-                                                          InputLabels="@StabilityLabels"
+                                                          ChartSeries="@stabilitySeries"
+                                                          ChartLabels="@StabilityLabels"
                                                           ChartOptions="@StabilityChartOptions" />
                                             </div>
                                         </div>
@@ -670,11 +670,10 @@
 
 @code {
     private static readonly string[] StabilityLabels = ["Stable", "Unstable"];
-    private static readonly ChartOptions StabilityChartOptions = new()
+    private static readonly PieChartOptions StabilityChartOptions = new()
     {
         ChartPalette = ["#4CAF50", "#FF9800"],
-        ShowLegend = false,
-        ShowLabels = false
+        ShowLegend = false
     };
 
     private List<CircuitInputOutputStat> _circuitInputOutputStats = [];

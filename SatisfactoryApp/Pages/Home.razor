@@ -15,20 +15,20 @@
          Elevation="2"
          ActivePanelIndexChanged="OnTabChanged"
          KeepPanelsAlive
-         PanelClass="pt-1">
-    <MudTabPanel Text="Machines" Icon="@MudBlazor.FontIcons.MaterialSymbols.Outlined.Print" Class="pt-1">
+         TabPanelsClass="pt-1">
+    <MudTabPanel Text="Machines" Icon="@MudBlazor.FontIcons.MaterialSymbols.Outlined.Print" Class="pt-1" PanelClass="pt-1">
         <MachinesTab />
     </MudTabPanel>
-    <MudTabPanel Text="Factories" Icon="@MudBlazor.FontIcons.MaterialSymbols.Outlined.Factory" Class="pt-1">
+    <MudTabPanel Text="Factories" Icon="@MudBlazor.FontIcons.MaterialSymbols.Outlined.Factory" Class="pt-1" PanelClass="pt-1">
         <FactoriesSummary />
     </MudTabPanel>
-    <MudTabPanel Text="Stations" Icon="@MudBlazor.FontIcons.MaterialSymbols.Outlined.Train" Class="pt-1">
+    <MudTabPanel Text="Stations" Icon="@MudBlazor.FontIcons.MaterialSymbols.Outlined.Train" Class="pt-1" PanelClass="pt-1">
         <StationsTab />
     </MudTabPanel>
-    <MudTabPanel Text="Resources" Icon="@MudBlazor.FontIcons.MaterialSymbols.Outlined.DataUsage" Class="pt-1">
+    <MudTabPanel Text="Resources" Icon="@MudBlazor.FontIcons.MaterialSymbols.Outlined.DataUsage" Class="pt-1" PanelClass="pt-1">
         <ResourcesTab />
     </MudTabPanel>
-    <MudTabPanel Text="Everything" Icon="@MudBlazor.FontIcons.MaterialSymbols.Outlined.GridView" Class="pt-1">
+    <MudTabPanel Text="Everything" Icon="@MudBlazor.FontIcons.MaterialSymbols.Outlined.GridView" Class="pt-1" PanelClass="pt-1">
         <MudGrid Spacing="3">
             <MudItem xs="12">
                 <MachineFilters />
@@ -38,10 +38,10 @@
             </MudItem>
         </MudGrid>
     </MudTabPanel>
-    <MudTabPanel Text="Instructions" Icon="@MudBlazor.FontIcons.MaterialSymbols.Outlined.Help" Class="pt-1 special-tab">
+    <MudTabPanel Text="Instructions" Icon="@MudBlazor.FontIcons.MaterialSymbols.Outlined.Help" Class="pt-1 special-tab" PanelClass="pt-1">
         <InstructionsTab />
     </MudTabPanel>
-    <MudTabPanel Text="Credits" Icon="@MudBlazor.FontIcons.MaterialSymbols.Outlined.Coffee" Class="pt-1 special-tab">
+    <MudTabPanel Text="Credits" Icon="@MudBlazor.FontIcons.MaterialSymbols.Outlined.Coffee" Class="pt-1 special-tab" PanelClass="pt-1">
         <CreditsTab />
     </MudTabPanel>
 </MudTabs>
